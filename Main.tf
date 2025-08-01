@@ -10,7 +10,7 @@ resource "azurerm_resource_group" "rg" {
 }
 
 # Create a storage account
-resource "azurerm_storage_account" "st" {
+resource "azurerm_storage_account" "sa" {
   name                     = "mystorageaccountmanu"
   resource_group_name      = azurerm_resource_group.rg.name
   location                 = azurerm_resource_group.rg.location
